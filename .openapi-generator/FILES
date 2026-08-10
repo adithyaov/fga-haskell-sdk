@@ -1,0 +1,15 @@
+.codecov.yml
+.github/CODEOWNERS
+.github/ISSUE_TEMPLATE/bug_report.yaml
+.github/ISSUE_TEMPLATE/config.yaml
+.github/ISSUE_TEMPLATE/feature_request.yaml
+.gitignore
+CONTRIBUTING.md
+LICENSE
+README.md
+Setup.hs
+VERSION.txt
+lib/OpenFGA/API.hs
+lib/OpenFGA/Types.hs
+openfga.cabal
+stack.yaml
